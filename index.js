@@ -14,3 +14,18 @@ app.use(express.json());
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Server ready on http://localhost:${PORT}`));
+
+app.post("/generate-text", async (request, response) => {
+  const { prompt } = request.body;
+
+  try {
+    const res = await ai.models.generateContent({
+      model: GEMINI_MODEL,
+      contents: prompt,
+    });
+    response.status(200).json({ result: res.text });
+  } catch (e) {
+    console.log(e);
+    response.status(500).json({ message: e.message });
+  }
+});
