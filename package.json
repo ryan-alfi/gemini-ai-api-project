@@ -1,0 +1,19 @@
+{
+  "name": "gemini-flash-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Ari Fajrianda Alfi",
+  "license": "ISC",
+  "type": "module",
+  "description": "This module provides an API for interacting with Google's Gemini Flash model, allowing users to generate text and images using the model's capabilities.",
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
